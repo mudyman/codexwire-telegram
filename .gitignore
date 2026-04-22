@@ -1,0 +1,6 @@
+.env
+bots.json
+__pycache__/
+*.pyc
+.venv/
+*.log

@@ -1,0 +1,7 @@
+{
+  "default": {
+    "token": "YOUR_BOT_TOKEN_HERE",
+    "name": "Codex Bot",
+    "description": "Codex CLI 助手 - 代码、对话、图片识别"
+  }
+}
